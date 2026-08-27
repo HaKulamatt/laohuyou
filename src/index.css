@@ -1,0 +1,67 @@
+:root {
+  --ink: #1c1917;
+  --ink-soft: #44403c;
+  --paper: #f7faf9;
+  --paper-deep: #eef3f2;
+  --teal: #0a6e6e;
+  --teal-bright: #0d8a8a;
+  --teal-mist: #d5ecea;
+  --amber: #e6a817;
+  --danger: #c45c4a;
+  --toolbar: rgba(28, 25, 23, 0.92);
+  --toolbar-border: rgba(255, 255, 255, 0.08);
+  --shadow: 0 18px 50px rgba(28, 25, 23, 0.18);
+  --radius: 14px;
+  --font-brand: "Noto Serif SC", "Songti SC", serif;
+  --font-ui: "Outfit", "PingFang SC", "Hiragino Sans GB", sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: var(--font-ui);
+  color: var(--ink);
+  background:
+    radial-gradient(ellipse 90% 60% at 10% 0%, #b8d9d6 0%, transparent 55%),
+    radial-gradient(ellipse 70% 50% at 95% 15%, #f2d9a0 0%, transparent 45%),
+    radial-gradient(ellipse 80% 70% at 50% 100%, #c5d8e8 0%, transparent 50%),
+    linear-gradient(160deg, #dce8e6 0%, #e8eee9 45%, #d4e0e8 100%);
+  background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+  touch-action: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+  color: inherit;
+}
+
+button:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(28, 25, 23, 0.2);
+  border-radius: 4px;
+}
